@@ -9,13 +9,10 @@ This wiki page is devoted to how to install and use the visualization tool
 * cd DSE_Cohort2_Traffic_Capstone/traffic/vis/stations
 
 ## Add the associated data
-
-### Create the "data" folder
-* mkdir data
-
-### Download the associated year(s) worth of data and unzip it
-* https://console.aws.amazon.com/s3/home?region=us-west-2#&bucket=dse-team2-2014&prefix=pivot_output_2015/
-
+* copy the data to the vis data folder from the final folder
+    cd /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone/final/data
+    cp weekend/total_flow_weekend_agg* /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone
+    cp weekday/total_flow_weekday_agg_transformed.pivot_20* /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone
 
 ## Start a web server in the "root" folder (ie: where the index.html is located)
 * python -m SimpleHTTPServer 8889 &
