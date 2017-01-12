@@ -16,6 +16,6 @@ https://docs.google.com/document/d/1MTVnfAPmpZK0k_u4nPz4ZJzD18Xs7syqpCkSht4nUgU/
 ### Resource Document
 https://docs.google.com/document/d/1F8Inzv1ELa6ctPOCKhs0xIyGPog_4qBHEAXMKAbIQ0g/edit
 
-Sections
-[Environment Setup](Environment)
-[Visualization Tool](Visualization)
+## Sections
+### [Environment Setup](Environment)
+### [Visualization Tool](Visualization)
