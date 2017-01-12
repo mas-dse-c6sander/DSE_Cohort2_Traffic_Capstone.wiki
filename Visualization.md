@@ -12,6 +12,7 @@ This wiki page is devoted to how to install and use the visualization tool
 
 ### Create the "data" folder
 * mkdir data
+
 ### Download the associated year(s) worth of data and unzip it
 * https://console.aws.amazon.com/s3/home?region=us-west-2#&bucket=dse-team2-2014&prefix=pivot_output_2015/
 
