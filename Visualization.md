@@ -9,6 +9,7 @@ This wiki page is devoted to how to install and use the visualization tool
 * cd DSE_Cohort2_Traffic_Capstone/traffic/vis/stations
 
 ## Add the associated data
+
 ### Create the "data" folder
 * mkdir data
 ### Download the associated year(s) worth of data and unzip it
