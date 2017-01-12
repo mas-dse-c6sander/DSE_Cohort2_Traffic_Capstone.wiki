@@ -1,0 +1,17 @@
+Welcome to the DSE_Cohort2_Traffic_Capstone wiki!
+
+# Project Organization
+
+## Kanban Board
+https://kanbanflow.com/board/39b5b82d84b139d7bef8e203f9b72794
+
+## Google Docs:
+
+### DSE260A Team 1 submission for 1 page project proposal
+https://docs.google.com/document/d/1uneE6s9WurBlm7KbAEbyrIILXWheAwbuc7BM0M3J7K0/edit
+
+### Ilkay/Yoav proposal
+https://docs.google.com/document/d/1MTVnfAPmpZK0k_u4nPz4ZJzD18Xs7syqpCkSht4nUgU/edit#heading=h.udnycnuqolam
+
+### Resource Document
+https://docs.google.com/document/d/1F8Inzv1ELa6ctPOCKhs0xIyGPog_4qBHEAXMKAbIQ0g/edit
