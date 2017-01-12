@@ -16,6 +16,9 @@ cd /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone/final/data
 
 cp weekend/total_flow_weekend_agg* /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone
 cp weekday/total_flow_weekday_agg_transformed.pivot_20* /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone
+cp ./final/data/weekend/total_flow_weekend_eigenvectors.pivot_* /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone/traffic/vis/stations/data/
+cp ./final/data/weekday/total_flow_weekday_eigenvectors.pivot_* /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone/traffic/vis/stations/data/
+
 ```
 
 ## Start a web server in the "root" folder (ie: where the index.html is located)
