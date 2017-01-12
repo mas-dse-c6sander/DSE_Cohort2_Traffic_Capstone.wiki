@@ -19,3 +19,7 @@ This wiki page is devoted to how to install and use the visualization tool
 
 ## Start a web server in the "root" folder (ie: where the index.html is located)
 * python -m SimpleHTTPServer 8889 &
+
+## Lessons Learned about cohort 1 visualization tool
+* The code doesn't work in chrome.
+** I believe this has to do with the order of the code.  resetForms() is called before it is declared.
