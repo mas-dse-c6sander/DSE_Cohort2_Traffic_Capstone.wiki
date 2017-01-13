@@ -1,7 +1,22 @@
 ## Recreation of Cohort 1 Final Notebook Analysis
 ### Complete
+
+#### ExploratoryDataAnalysis_CA2010
+DATASOURCE:
+
+These files were then copied to the project git repository and split into the following directories:
+dse_capstone/final/data/total_flow_*
+dse_capstone/final/data/occupancy_*
+dse_capstone/final/data/speed_*
+
+
+OBSERVATIONS:
+
+
+
+
 #### KMeans_GetOptimalClusterCount
-Observations: An inertia plot is generated after kmeans is executed against the total_flow_transformed.pivot_2009_grouping_weekday_pca_transform_tmp.csv data.
+OBSERVATIONS: An inertia plot is generated after kmeans is executed against the total_flow_transformed.pivot_2009_grouping_weekday_pca_transform_tmp.csv data.
 
 #### Reconstruction_NormalizedRootMeanSquareError-5FWY
 DATASOURCE: The data to regenerate this notebook is located in Cohort1’s S3 bucket in the following directory:
@@ -11,6 +26,11 @@ These files were then copied to the project git repository and split into the fo
 dse_capstone/final/data/5fwy_reconstruction/*
 
 OBSERVATIONS: This notebook ran quickly. Reconstructions are pretty far off.  The error seems high.  **It may be worth it to investigate why the reconstructions are so far of the sample.
+
+
+#### Traffic_Station_Meta_to_JSON
+Need to install the osgeo library
+
 
 #### Reconstruction_NormalizedRootMeanSquareError
 DATASOURCE: The data to regenerate this notebook is located in Cohort1’s S3 bucket in the following directory:
