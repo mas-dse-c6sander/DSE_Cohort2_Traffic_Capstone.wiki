@@ -1,4 +1,4 @@
-## Recreation of Cohort 1 Analysis
+## Recreation of Cohort 1 Final Notebook Analysis
 ### Complete
 #### KMeans_GetOptimalClusterCount
 Observations: An inertia plot is generated after kmeans is executed against the total_flow_transformed.pivot_2009_grouping_weekday_pca_transform_tmp.csv data.
