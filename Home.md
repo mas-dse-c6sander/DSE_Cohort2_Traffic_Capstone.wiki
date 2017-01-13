@@ -13,8 +13,11 @@ https://docs.google.com/document/d/1uneE6s9WurBlm7KbAEbyrIILXWheAwbuc7BM0M3J7K0/
 ### Ilkay/Yoav proposal
 https://docs.google.com/document/d/1MTVnfAPmpZK0k_u4nPz4ZJzD18Xs7syqpCkSht4nUgU/edit#heading=h.udnycnuqolam
 
-### Resource Document
+### Project Document
 https://docs.google.com/document/d/1F8Inzv1ELa6ctPOCKhs0xIyGPog_4qBHEAXMKAbIQ0g/edit
+
+### Cohort 1 Question Document
+https://docs.google.com/document/d/1_lPC3fesHYGx80TrlvYWXgHQmb4oFvS52yigUIWc4Sc/edit
 
 ## Sections
 ### [Environment Setup](Environment)
