@@ -1,6 +1,16 @@
 ## Recreation of Cohort 1 Final Notebook Analysis
 ### Complete
 
+#### eigenvector_analysis.py - Bokeh Interactive Viz
+DATASOURCE:
+The data for this file is in 
+dse_capstone/
+dse_capstone/final/data/weekday/
+
+OBSERVATIONS:  This is not a notebook like Dr Freund expected.  Instead its a .py file.  To run the visualization, from the terminal, navigate to the root directory of the git repo and:
+From Terminal: bokeh serve final/eigenvector_analysis.py
+In Browser: http://localhost:5006/eigenvector_analysis
+
 #### ExploratoryDataAnalysis_CA2010
 DATASOURCE:
 
