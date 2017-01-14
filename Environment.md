@@ -1,8 +1,8 @@
 # Python Configuration Control
 If you are using python.org's distribution, follow the `virtualenv` instructions.  If you are using an anaconda installation, follow the `anaconda` instructions.
 
-* [virtualenv (python.org)](#Virtualenv)
-* [anaconda](#Anaconda)
+* [virtualenv (python.org)](#virtualenv)
+* [anaconda](#anaconda)
 
 To confirm the distribution.  If python.org distribution you'll see something like the following
 ```bash
