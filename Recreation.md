@@ -3,8 +3,8 @@
 
 #### eigenvector_analysis.py - Bokeh Interactive Viz
 DATASOURCE:
-/n The data for this file is in the following directories.
-/n dse_capstone/
+The data for this file is in the following directories.
+\n dse_capstone/
 /n dse_capstone/final/data/weekday/
 
 OBSERVATIONS:  This is not a notebook like Dr Freund expected.  Instead its a .py file.  To run the visualization, from the terminal, navigate to the root directory of the git repo and:
