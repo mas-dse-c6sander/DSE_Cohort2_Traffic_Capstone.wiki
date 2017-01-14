@@ -49,7 +49,30 @@ OBSERVATIONS: This notebook ran quickly. Reconstructions are pretty far off.  Th
 
 
 #### Traffic_Station_Meta_to_JSON
-Need to install the osgeo library
+REQUIREMENTS: This notebook requires a geospatial support library, OSGEO's GDAL.
+```
+conda install gdal
+```
+Additionally, prior to launching the jupyter notebook, the GDAL data environment variable needs to be configured.  In the following example, GDAL has been installed to the `capstone` environment using Anaconda.  Non-Anaconda environments will have a different path:
+```
+export GDAL_DATA=/Users/username/anaconda/envs/capstone/share/gdal
+```
+
+DATASOURCES: This notebook pulls together several data sources and combines them with the PEMS stations.
+
+* s3://dse-team2-2014/dse_traffic/meta 
+* [Census shapefiles](https://www.census.gov/geo/reference/ua/urban-rural-2010.html)
+([source 1](http://www2.census.gov/geo/tiger/TIGER2010/UA/2010/tl_2010_us_uac10.zip),
+[source 2](https://www2.census.gov/geo/tiger/TIGER2010/ZCTA5/2010/tl_2010_06_zcta510.zip))
+* [Population density](https://blog.splitwise.com/2014/01/06/free-us-population-density-and-unemployment-rate-by-zip-code/) ([source](https://s3.amazonaws.com/SplitwiseBlogJB/Zipcode-ZCTA-Population-Density-And-Area-Unsorted.csv))
+
+OBSERVATIONS: This notebook is used to produce a number of supporting JSON files for use within other notebooks (and/or data analysis steps):
+* station_direction.json
+* station_meta_density.json
+* station_meta_ML.json
+* station_meta_ML2.json
+* station_meta2.json
+
 
 ***
 
