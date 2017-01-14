@@ -3,7 +3,7 @@
 
 #### eigenvector_analysis.py - Bokeh Interactive Viz
 DATASOURCE:
-The data for this file is in 
+The data for this file is in the following directories.
 dse_capstone/
 dse_capstone/final/data/weekday/
 
