@@ -25,7 +25,11 @@ dse_capstone/final/data/speed_*
 
 
 OBSERVATIONS:  
-
+The following are observations about the eigenvectors of Traffic Flow:  
+* The first eigenvector represents the negation of the mean vector.  This is because the entire vector is less than zero.  Adding a high coefficient of this vector will decrease the flow vector, eventually to zero.  This vector explains 80% of the variance.
+* The second eigenvector represents the difference between morning and evening flows.  A large positive coefficient would mean that traffic is heavier in the morning.  A large negative coefficient would mean that traffic is heavier in the evening.  This vector explain 9% of the variance.
+* The third eigenvector represents how much heavier traffic is during rush hours (both morning and evening) than the rest of the time.  A large coefficient of this vector would mean rush hours have much more traffic than regular times.  Its important to note that it affects both morning and evening (nearly equally).  This vector explains 3% of the variance.
+* The fourth eigenvector shifts the rush hour to earlier or later in the day.  It has a larger impact on the morning rush hour.  A high positive coefficient here means that rush hour is earlier in the day.  A high negative coefficient means that rush hour is later in the day.  This vector explains 1% of the variance.
 
 
 ***
