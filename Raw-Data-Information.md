@@ -26,7 +26,7 @@ it takes  for  a  vehicle  to  pass  over  them.    This  measure  is  called  o
 To  calculate  speed,  it  is  necessary  to  know  distance  and  time. PeMS  measures  the  length  of  time  a  detector  is activated when a vehicle passes over it.  To estimate the speed, PeMS needs the length of the vehicle.
   This length must  be  calculated  using  real-world  data  because  detectors  vary  in  tuning  and  each  lane  has a  different composition of traffic.  The result of these calculations is called the g-factor.  PeMS calculates a g-factor for each detector and for each time of day.  With the g-factor and the time measured by the sensor, PeMS calculates the speed and summarizes the estimated speeds over time and space.
 
-#### Data Diagnostics and Data Imputation
+### Data Diagnostics and Data Imputation
 Reword more data found on pg 10 of the user manual: If PeMS considers detectors to be not providing "good" data or data is missing then it will imputes the data.
 
 The four main imputation methods are:
@@ -36,5 +36,25 @@ The four main imputation methods are:
    - Cluster medians
 
 This method is used to create a 30-second data set without gaps.  This data is then aggregated into 5 minute increments.
+
+### Detector Health
+See Chapter 3 of the user manual.
+
+
+
+| **Test Num** | **Det Types** | **Condition** | **Description** | **Diagnostic Test** | **Data Used** | **Diagnostic** |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | ML , HOV, Ramp | Never receive any data samples | PeMS break down this condition into three bins based on the communication infrastructure. The first bin indicates that none of the detectors on the same communication line as the selected detector are reporting data. Note that information about communication lines is not always available. In this case, this test is omitted. | Number of samples received is equal to zero for all detectors on the same communication line. | 30-sec | Line Down |
+| 1 | ML , HOV, Ramp | Never receive any data samples |The second bin indicates that none of the detectors attached to the same controller as the selected detector are reporting data. This probably indicates no power at this location or the communication link is broken. | Number of samples received is equal to zero for all detectors attached to the controller. If communication line information is available, then at least one other controller on the same line is reporting data. | 30-sec | Ctlr Down |
+| 1 | ML , HOV, Ramp | Never receive any data samples |The third bin indicates that the individual detector is not reporting any data, but other detectors on the same controller are sending samples. This most likely indicates a software configuration error or bad wiring. | Number of samples received is equal to zero, but other detectors on the same controller are reporting data. | 30-sec | No Data |
+| 2 | ML , HOV, Ramp | Too few data samples | PeMS received some samples but not enough to perform diagnostic tests. Other detectors reported more samples (so the data feed did not die). | # of samples &lt; 60% of the max collected samples during the test period. | 30-sec | Insufficient Data |
+| 3 | ML , HOV, Ramp | Zero occ or flow | There are too many samples with an occupancy (ML only) or flow (RM only) of zero. PeMS suspects that the detector card (in the case of standard loop detectors) is off. | ML: # zero occ samples &gt; % of the max collected samples during the test period. RM: # zero flow samples &gt; % of the max collected samples during the test period. | 30-sec | Card Off |
+| 4 | ML , HOV, Ramp | High values | There are too many samples with either occupancy above 0% (ML only) or flow above veh/30-sec (ramps only). The detector is probably stuck on. | ML: # high occ samples &gt; % of the max collected samples during the test period. RM: # high flow samples &gt; % of the max collected samples during the test period. | 30-sec | High Val |
+| 5 | ML , HOV | Flow-Occ mismatch | There are too many samples where the flow is zero and the occupancy is non- zero. This could be caused by the detector hanging on. | # flow-occ mismatch samples &gt; % of the max collected samples during the test period. | 30-sec | Interm ittent |
+| 6 | ML , HOV | Occupancy is constant | The detector is stuck at some value for some reason. PeMS knows that occupancy should have some variation over the day. PeMS count the number of times that the occupancy value is non-zero and repeated from the last sample (is exactly the same as the last sample). | # repeated occupancyvalues &gt; 5-min samples. | 5-min | Constant |
+| 7 | ML , HOV, Ramp | Not enough data samples received | Data feed itself died and PeMS could not collect enough data samples during the day to run the tests. On days where this occurs PeMS mark the detectors that were previously good as good and ones that were previouslybad as _Feed Unstable_. | # of raw data samples collected during the test period received is less than 60% of total expected during test period. | 30-sec | Feed Unstable |
+
+
+
 ## Clearing house data
 ### 5 minute data
