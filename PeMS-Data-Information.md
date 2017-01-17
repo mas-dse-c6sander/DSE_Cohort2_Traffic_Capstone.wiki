@@ -72,8 +72,26 @@ In PeMS, occupancy is a quantity that is measured by a detector. It is the perce
 VMT is the total miles driven by all of the vehicles over a freeway segment during a specified time period. When plotted over a spatial segment, this quantity is simply the sum of VMT from the individual detectors. VHT is the total amount of time spent by all of the vehicles over a freeway segment during a specified time period. When plotted over a spatial segment, this quantity is simply the sum of VHT from the individual detectors. Q is the sum of VMT divided by the sum of VHT. For a freeway segment over time it is a measure of the efficiency of the transportation system. It is also the space mean speed (or the harmonic mean of speeds on the freeway).
 
 ## Clearing house data
-### 5 minute data fields
+### Meta Data Fields
 
+| **Name** | **Comment** | **Units** |
+| --- | --- | --- |
+| ID | An integer value that uniquely indenties the Station Metadata. Use this value to &#39;join&#39; other clearinghouse files that contain Station Metadata |   |
+| Freeway | Freeway Number |   |
+| Freeway Direction | A string indicating the freeway direction. |   |
+| County Identifier | The unique number that identifies the county that contains this census station within PeMS. |   |
+| City | City |   |
+| State Postmile | State Postmile. |   |
+| Absolute Postmile | Absolute Postmile. |   |
+| Latitude | Latitude. |   |
+| Longitude | Longitude. |   |
+| Length | Length |   |
+| Type | Type. |   |
+| Lanes | Total number of lanes. |   |
+| Name | Name. |   |
+| User IDs[1-4] | User-entered string identifier. |   |
+
+### 5 Minute Data Fields
 
 | **Name** | **Comment** | **Units** |
 | --- | --- | --- |
@@ -98,3 +116,34 @@ Avg Speed | Flow-weighted average of lane N speeds. If flow is 0, mathematical a
 Observed | 1 indicates observed data, 0 indicates imputed. |   |
 
 In summary going off of the Observed column let's us know which of the data has been created by the PeMS system vs. what was directly seen by the sensors.  This could be used as a way to determine which sensors are operational or not.
+
+### CHP Incident Data Fields
+
+| **Name** | **Comment** | **Units** |
+| --- | --- | --- |
+| **CHP Incidents Day file** |
+|   | Incident ID | An integer value that uniquely identifies this incident within PeMS. |   |
+|   | CC Code | CC Code |   |
+|   | Incident Number | an integer incident number |   |
+|   | Timestamp | Date and time of the incident with a format of MM/DD/YYYY HH24:MI:SS. For example 9/3/2013 13:58, indicating 9/3/2013 1:58 PM. |   |
+|   | Description | A textual description of the incident. |   |
+|   | Location | A textual description of the location. |   |
+|   | Area | A textual description of the Area. For example, East Sac. |   |
+|   | Zoom Map | Zoom Map |   |
+|   | TB xy | Lat/lon in state plane. Available from 4/9/2009 |   |
+|   | Latitude | Latitude |   |
+|   | Longitude | Longitude |   |
+|   | District | The District number |   |
+|   | County FIPS ID | The FIPS County identifier. |   |
+|   | City FIPS ID | The FIPS City identifier. |   |
+|   | Freeway Number | Freeway Number |   |
+|   | Freeway Direction | A string indicating the freeway direction. |   |
+|   | State Postmile | State Postmile |   |
+|   | Absolute Postmile | Absolute Postmile |   |
+|   | Severity | Severity |   |
+|   | Duration | Duration | minutes |
+| **CHP Incidents Detail Day File** |
+|   | incident\_id | Incident ID |   |
+|   | detail\_id | Detail ID |   |
+|   | Timestamp | Date and time of the incident with a format of MM/DD/YYYY HH24:MI:SS. For example 9/3/2013 13:58, indicating 9/3/2013 1:58 PM. |   |
+|   | description | Description |   |
