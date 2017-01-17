@@ -40,8 +40,6 @@ This method is used to create a 30-second data set without gaps.  This data is t
 ### Detector Health
 See Chapter 3 of the user manual.
 
-
-
 | **Test Num** | **Det Types** | **Condition** | **Description** | **Diagnostic Test** | **Data Used** | **Diagnostic** |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | ML , HOV, Ramp | Never receive any data samples | PeMS break down this condition into three bins based on the communication infrastructure. The first bin indicates that none of the detectors on the same communication line as the selected detector are reporting data. Note that information about communication lines is not always available. In this case, this test is omitted. | Number of samples received is equal to zero for all detectors on the same communication line. | 30-sec | Line Down |
@@ -54,7 +52,25 @@ See Chapter 3 of the user manual.
 | 6 | ML , HOV | Occupancy is constant | The detector is stuck at some value for some reason. PeMS knows that occupancy should have some variation over the day. PeMS count the number of times that the occupancy value is non-zero and repeated from the last sample (is exactly the same as the last sample). | # repeated occupancyvalues &gt; 5-min samples. | 5-min | Constant |
 | 7 | ML , HOV, Ramp | Not enough data samples received | Data feed itself died and PeMS could not collect enough data samples during the day to run the tests. On days where this occurs PeMS mark the detectors that were previously good as good and ones that were previouslybad as _Feed Unstable_. | # of raw data samples collected during the test period received is less than 60% of total expected during test period. | 30-sec | Feed Unstable |
 
+Pg 72 states that we can see on which imputation method was used to create the data.  It might be worthwhile to see if we could download that data.
 
+### Station Level Analysis (Definitions)
+
+#### Traffic Flow (Volume)
+In PeMS, traffic flow (volume) is a quantity representing the number of vehicles that passed over each detector on the roadway in a given time period. The units are usually reported in terms of vehicles per time period (i.e. 5-min flow, hourly flow, etc.). Freeways typically have a capacity of approximately 2,000 hourly flow (vehicles per hour) per lane (at one individual detector).
+
+#### Speed
+
+In PeMS, speed is the rate of motion at which a detector records drivers operating their vehicles. For individual detectors (meaning an individual lane) the speed is either measured directly (as is possible with radar detectors) or is calculated using a g-factor accompanying the flow and occupancy (as with single-loop detectors). For the aggregate speed that spans all of the loops, the speed is the flow-weighted mean across the lanes.
+The g-factor is a conversion factor used to convert the measured quantities of flow and occupancy into speed for detectors that do not measure speed directly. The g-factor is a combination of two quantities: 1) the average length of the vehicles traveling over the detector and 2) the tuning of the detector. Each detector in the system has its own tuning characteristics. PeMS calculates a g-factor for every single detector over every 5-minute period for an entire week. By doing this, PeMS captures the weekly characteristics of the traffic mix as well as the individual characteristics of each detector.
+For more detailed information on speeds and g-factors, go to System Calculations in the Help link.
+
+#### Occupancy (percent time over detector) and Density
+In PeMS, occupancy is a quantity that is measured by a detector. It is the percentage of time that a detector is “on” for a given time period (in other words, the percentage of time in which vehicles are passing over the detector). Occupancy is a percentage that ranges from 0 to 100%. The occupancy data is available only at the station level, as it is an individual point measure. Occupancy plots and tables can be pulled in much the same way they are for flow and speed. Users can query occupancy data at any detector station shown in PeMS. At a vehicle detector station (VDS) page in PeMS, occupancy data can be queried by going to Performance pull-down menu and selecting Aggregates and one of the four report options: Time Series, Time of Day, Day of Week, and Quantity Relationships.
+
+#### Vehicle Miles Traveled (VMT), Vehicle Hours Traveled (VHT), and Q (VMT/VHT)
+VMT is the total miles driven by all of the vehicles over a freeway segment during a specified time period. When plotted over a spatial segment, this quantity is simply the sum of VMT from the individual detectors. VHT is the total amount of time spent by all of the vehicles over a freeway segment during a specified time period. When plotted over a spatial segment, this quantity is simply the sum of VHT from the individual detectors. Q is the sum of VMT divided by the sum of VHT. For a freeway segment over time it is a measure of the efficiency of the transportation system. It is also the space mean speed (or the harmonic mean of speeds on the freeway).
 
 ## Clearing house data
 ### 5 minute data
+
