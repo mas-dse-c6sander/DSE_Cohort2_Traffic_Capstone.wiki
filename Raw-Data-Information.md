@@ -97,4 +97,4 @@ Avg Speed | Flow-weighted average of lane N speeds. If flow is 0, mathematical a
 | Lane N
 Observed | 1 indicates observed data, 0 indicates imputed. |   |
 
-
+In summary going off of the Observed column let's us know which of the data has been created by the PeMS system vs. what was directly seen by the sensors.  This could be used as a way to determine which sensors are operational or not.
