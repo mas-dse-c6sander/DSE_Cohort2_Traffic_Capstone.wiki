@@ -14,7 +14,7 @@ This wiki page is devoted to how to install and use the visualization tool
 python -m SimpleHTTPServer 8889 &
 ```
 ## Launch a browser (firefox works, chrome doesn't)
-# http://localhost:8889
+* http://localhost:8889
 
 ## Lessons Learned about cohort 1 visualization tool
 * The code doesn't work in chrome.
