@@ -3,27 +3,27 @@
 This wiki page is devoted to how to install and use the visualization tool
 
 # Download the visualization tool
-## Download the repo 
-* git clone git@github.com:<username>/DSE_Cohort2_Traffic_Capstone.git
-## Go to the visualization tool folder
-* cd DSE_Cohort2_Traffic_Capstone/traffic/vis/stations
-
-## Add the associated data
-* copy the data to the vis data folder from the final folder
-
-```bash
-cd /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone/final/data
-
-cp weekend/total_flow_weekend_agg* /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone
-cp weekday/total_flow_weekday_agg_transformed.pivot_20* /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone
-cp ./final/data/weekend/total_flow_weekend_eigenvectors.pivot_* /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone/traffic/vis/stations/data/
-cp ./final/data/weekday/total_flow_weekday_eigenvectors.pivot_* /Users/bohr/workspace/capstone/DSE_Cohort2_Traffic_Capstone/traffic/vis/stations/data/
-
+## Download the tarball given by Conway
+* https://console.aws.amazon.com/s3/home?region=us-west-2#&bucket=dse-team1-2015&prefix=additional_cohort1_material/
+** capstone_vis.tar.gz
+## extract
+** tar xzf capstone_vis.tar.gz
+## run a simple webserver
+* Start a web server in the "root" folder (ie: where the index.html is located)
 ```
-
-## Start a web server in the "root" folder (ie: where the index.html is located)
-* python -m SimpleHTTPServer 8889 &
+python -m SimpleHTTPServer 8889 &
+```
+## Launch a browser (firefox works, chrome doesn't)
+# http://localhost:8889
 
 ## Lessons Learned about cohort 1 visualization tool
 * The code doesn't work in chrome.
 ** I believe this has to do with the order of the code.  resetForms() is called before it is declared.
+
+## Don't use the repo
+Although all of the source code is in the repo to run the visualization not all of the code exists to create the needed data files.  Unfortunately this has been lost by Cohort 1.  Cohort 2 will have to decide how to overcome this issue.
+* git clone git@github.com:<username>/DSE_Cohort2_Traffic_Capstone.git
+### Go to the visualization tool folder
+* cd DSE_Cohort2_Traffic_Capstone/traffic/vis/stations
+
+
