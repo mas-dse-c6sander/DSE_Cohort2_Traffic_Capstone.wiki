@@ -110,10 +110,8 @@ VMT is the total miles driven by all of the vehicles over a freeway segment duri
 | Lane N Samples | Number of good samples received for lane N. N ranges from 1 to the number of lanes at the location. |   |
 | Lane N Flow | Total flow for lane N over the 5-minute period normalized by the number of good samples. | Veh/5-min |
 | Lane N Avg Occ | Average occupancy for lane N expressed as a decimal number between 0 and 1. N ranges from 1 to the number of lanes at the location. | % |
-| Lane N
-Avg Speed | Flow-weighted average of lane N speeds. If flow is 0, mathematical average of 5-minute lane speeds. N ranges from 1 to the number of lanes | Mph |
-| Lane N
-Observed | 1 indicates observed data, 0 indicates imputed. |   |
+| Lane N Avg Speed | Flow-weighted average of lane N speeds. If flow is 0, mathematical average of 5-minute lane speeds. N ranges from 1 to the number of lanes | Mph |
+| Lane N Observed | 1 indicates observed data, 0 indicates imputed. |   |
 
 In summary going off of the Observed column let's us know which of the data has been created by the PeMS system vs. what was directly seen by the sensors.  This could be used as a way to determine which sensors are operational or not.
 
