@@ -209,3 +209,7 @@ To export the virtual environment spec, use:
 ```
 conda env export > environment.yml
 ```
+## To create a conda environment based upon the exported environment.yml
+```
+conda env create -f path/to/environment.yml
+```
