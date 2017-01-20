@@ -20,6 +20,9 @@ magnetometers.    To  explain  how  the  data  flow  from  the  field  into  PeM
 inductive loops, the most common type of detection device currently used by Caltrans.  A machine in a cabinet at 
 the  side  of  the  road  (a  controller)  records  data  from  loops  installed  at  specific  locations  on  the  freeway.    The machine senses when vehicles travel over the loops by reading the number of times (flow) and for how long the inductance of the loops changes (occupancy).  The controller sends this information to the District TMC via modem every 30 seconds. 
 
+### PeMS Links
+* http://pems.dot.ca.gov/?html_x=17&report_form=1&gb=fwy&district_id=3&dnode=search&content=cnt_search&center=39.159822%2C-121.335533&zoom=7&view=p#39.159083,-121.347427,11
+
 ### System Calculations
 The  automated  detectors  deployed  around  the  state  that  report  data  to  PeMS  measure  the  amount  of  time 
 it takes  for  a  vehicle  to  pass  over  them.    This  measure  is  called  occupancy. PeMS  takes  occupancy  and uses  it  to calculate other performance measures, such as speed and delay.
