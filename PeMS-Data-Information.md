@@ -103,7 +103,7 @@ VMT is the total miles driven by all of the vehicles over a freeway segment duri
 | District | District # |   |
 | Freeway # | Freeway # |   |
 | Direction of Travel | N, S, E, W |   |
-| Lane Type | A string indicating the type of lane. Possible values (and their meaning are:<br>- CD (Coll/Dist)<br>- CH (Conventional Highway)<br>- FF (Fwy-Fwy connector)<br>- FR (Off Ramp)<br>- HV (HOV)<br>- ML (Mainline)<br>- OR (On Ramp)<br> |   |
+| Lane Type | A string indicating the type of lane. Possible values (and their meaning are:<br>- [CD (Coll/Dist)](https://ftp.dot.state.tx.us/pub/txdot-info/aus/collector-distributor-fact-sheet.pdf)<br>- CH (Conventional Highway)<br>- FF (Fwy-Fwy connector)<br>- FR (Off Ramp)<br>- HV (HOV)<br>- ML (Mainline)<br>- OR (On Ramp)<br> |   |
 | Station Length | Segment length covered by the station in miles/km. |   |
 | Samples | Total number of samples received for all lanes. |   |
 | % Observed | Percentage of individual lane points at this location that were observed (e.g. not imputed). | % |
