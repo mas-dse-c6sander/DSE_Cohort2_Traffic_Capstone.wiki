@@ -195,7 +195,7 @@ conda install -n capstone [package]
 ## Delete Virtual Environment
 To remove this environment, use:
 ```
-conda remove -n capstone -all
+conda remove -n capstone --all
 ```
 
 ## List Virtual Environments
