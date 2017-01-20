@@ -12,6 +12,6 @@ Also it looks like the PeMS site offers all data from 1999 but starting in 2003 
 
 ## Imputed Data
 ### For d11 2016
-*Over the month of Jan 2016, ~5% of the stations always have 0% observed data
-*Over the month of Jan 2016, 10% of the stations had less than 50% of observed data
-*Over the month of Jan 2016, the total amount of data 100% observed is ~80%. Therefore, only 80% of the stations worked 100% of the time.
+* Over the month of Jan 2016, ~5% of the stations always have 0% observed data
+* Over the month of Jan 2016, 10% of the stations had less than 50% of observed data
+* Over the month of Jan 2016, the total amount of data 100% observed is ~80%. Therefore, only 80% of the stations worked 100% of the time.
