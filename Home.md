@@ -25,7 +25,7 @@ https://docs.google.com/document/d/1_lPC3fesHYGx80TrlvYWXgHQmb4oFvS52yigUIWc4Sc/
 ### [Recreation of Cohort 1 Material](Recreation)
 ### [Sprint Reflectives](Sprint Details)
 ### [PeMS Data Information](PeMS Data Information)
-### [Data exploration for on/off ramp] (On off ramp)
+### [Data exploration for on/off ramp data] (On off ramp)
 
 ## AWS Costs
 http://mas-dse-usage-reports.s3-website-us-east-1.amazonaws.com/aws/tags/cost/team1/2017/01/
