@@ -25,7 +25,6 @@ https://docs.google.com/document/d/1_lPC3fesHYGx80TrlvYWXgHQmb4oFvS52yigUIWc4Sc/
 ### [Recreation of Cohort 1 Material](Recreation)
 ### [Sprint Reflectives](Sprint Details)
 ### [PeMS Data Information](PeMS Data Information)
-### [Data exploration for on/off ramps] (Data exploration for ramps)
 ### [Data exploration] (Data Exploration)
 
 ## AWS Costs
