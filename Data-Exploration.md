@@ -20,8 +20,16 @@ Data imputed by PeMS _**is**_ aggregated into the 5-minute data files (flow, spe
 Data imputation methodology derived from
 
 [_"Detecting errors and imputing missing data for single loop surveillance systems"_ 
-by Chen, Kwon, Skabardonis and Varaiya (UCBerkley)](http://pems.dot.ca.gov/Papers/loops_asv2.pdf)
+by Chen, Kwon, Skabardonis and Varaiya (2002, UCBerkley)](http://pems.dot.ca.gov/Papers/loops_asv2.pdf)
 
+In this methodology, sensors are declared good or bad for an entire day based on analysis of the previous day's data for that sensor.  Sensors can be declared bad if they exhibit one or more of the following failure modes:
+
+| Failure mode | Likely reason for failure |
+|--------------|-----------------------------|
+| Occupancy and flow are mostly zero | Sensor stuck signaling 'off' |
+| Non-zero occupancy and zero flow | Sensor 'on' signal hangs  |
+| Very high occupancy | Sensor 'on' signal hangs  |
+| Constant occupancy and flow | Sensor stuck 'on' or 'off' |
 
 ### For d11 2016
 * Over the month of Jan 2016, ~5% of the stations always have 0% observed data
