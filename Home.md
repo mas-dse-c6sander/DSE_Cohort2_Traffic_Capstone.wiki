@@ -26,6 +26,7 @@ https://docs.google.com/document/d/1_lPC3fesHYGx80TrlvYWXgHQmb4oFvS52yigUIWc4Sc/
 ### [Sprint Reflectives](Sprint Details)
 ### [PeMS Data Information](PeMS Data Information)
 ### [Data exploration] (Data Exploration)
+### [Glossary](Glossary)
 
 ## AWS Costs
 http://mas-dse-usage-reports.s3-website-us-east-1.amazonaws.com/aws/tags/cost/team1/2017/01/
