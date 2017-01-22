@@ -41,7 +41,7 @@ Intelligence transportation system
 ## L
 
 #### LCS
-Lane closure system
+Lane closure system ([web reports](http://www.lcswebreports.dot.ca.gov/lcswebreports/), [commercial portal](http://www.dot.ca.gov/cwwp2/documentation/lcs/lcs.htm))
 
 ## M
 ## N
