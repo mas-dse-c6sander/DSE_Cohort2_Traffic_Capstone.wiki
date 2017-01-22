@@ -20,7 +20,7 @@ Data imputed by PeMS _**is**_ aggregated into the 5-minute data files (flow, spe
 Data imputation methodology derived from
 
 [_"Detecting errors and imputing missing data for single loop surveillance systems"_ 
-by Chen, Kwon, Skabardonis and Varaiya](http://pems.dot.ca.gov/Papers/loops_asv2.pdf)
+by Chen, Kwon, Skabardonis and Varaiya (UCBerkley)](http://pems.dot.ca.gov/Papers/loops_asv2.pdf)
 
 
 ### For d11 2016
