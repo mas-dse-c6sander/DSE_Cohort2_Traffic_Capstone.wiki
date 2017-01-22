@@ -29,9 +29,17 @@ Intelligence transportation system
 ## J
 ## K
 ## L
+
+#### LCS
+Lane closure system
+
 ## M
 ## N
 ## O
+
+#### Occupancy
+The amount of time it takes for a vehicle to pass over a sensor. (used to calculate other performance measures, such as speed and delay)
+
 ## P
 
 #### PeMS
