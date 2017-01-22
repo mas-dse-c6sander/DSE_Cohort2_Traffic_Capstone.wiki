@@ -15,7 +15,7 @@ Also it looks like the PeMS site offers all data from 1999 but starting in 2003 
 
 ## Imputed Data
 
-Data imputed by PeMS _*is*_ aggregated into the 5-minute data files. ([source](http://pems.dot.ca.gov/PeMS_Intro_User_Guide_v5.pdf), pg. 8)
+Data imputed by PeMS _**is**_ aggregated into the 5-minute data files (flow, speed, and occupancy). ([source](http://pems.dot.ca.gov/PeMS_Intro_User_Guide_v5.pdf), pg. 8)
 
 Data imputation methodology derived from
 
