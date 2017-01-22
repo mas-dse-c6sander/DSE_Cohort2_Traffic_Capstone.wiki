@@ -15,7 +15,13 @@ Also it looks like the PeMS site offers all data from 1999 but starting in 2003 
 
 ## Imputed Data
 
-Data imputed by PeMS is aggregated into the 5-minute data files. ([source](http://pems.dot.ca.gov/PeMS_Intro_User_Guide_v5.pdf), pg. 8)
+Data imputed by PeMS _*is*_ aggregated into the 5-minute data files. ([source](http://pems.dot.ca.gov/PeMS_Intro_User_Guide_v5.pdf), pg. 8)
+
+Data imputation methodology derived from
+
+[_"Detecting errors and imputing missing data for single loop surveillance systems"_ 
+by Chen, Kwon, Skabardonis and Varaiya](http://pems.dot.ca.gov/Papers/loops_asv2.pdf)
+
 
 ### For d11 2016
 * Over the month of Jan 2016, ~5% of the stations always have 0% observed data
