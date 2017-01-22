@@ -2,10 +2,17 @@
 
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
 
+
 ## A
 
 #### AADT
 Annual average daily traffic
+
+#### APC
+Automated passenger count
+
+#### AVL
+Automated vehicle location
 
 ## B
 ## C
@@ -15,6 +22,10 @@ Annual average daily traffic
 ## G
 ## H
 ## I
+
+#### ITS
+Intelligence transportation system
+
 ## J
 ## K
 ## L
@@ -22,6 +33,10 @@ Annual average daily traffic
 ## N
 ## O
 ## P
+
+#### PeMS
+Performance measurement system
+
 ## Q
 ## R
 ## S
@@ -30,6 +45,9 @@ Annual average daily traffic
 
 ## V
 
+#### VDS
+Vehicle detector station
+
 #### VHT
 Vehicle hours traveled
 
@@ -37,6 +55,10 @@ Vehicle hours traveled
 Vehicle miles traveled
 
 ## W
+
+#### WIM
+Weight-in-motion sensor
+
 ## X
 ## Y
 ## Z
