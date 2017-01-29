@@ -1,3 +1,5 @@
+There are wiggle-type variances in the traffic data.  We need to understand whether or not the wiggles are an artifact of data collection, or if they are indeed a function of traffic.  These functions are available to help analyze the wiggles by trying to smooth out the mean and then subtracting the wiggles to see the impact of the wiggles.
+
 ## aw.smooth(meanDataPath, type, factor)
 
 ### Parameters
