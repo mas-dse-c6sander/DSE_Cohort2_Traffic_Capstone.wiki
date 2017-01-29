@@ -21,6 +21,8 @@ https://kanbanflow.com/board/39b5b82d84b139d7bef8e203f9b72794
 
 ## Sections
 ### [Environment Setup](Environment)
+* [Git Tips](git-tips)
+
 ### [Visualization Tool](Visualization)
 ### [Recreation of Cohort 1 Material](Recreation)
 ### [Sprint Reflectives](Sprint Details)
