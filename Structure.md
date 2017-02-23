@@ -1,19 +1,17 @@
-    +Exploration
-    |description_of_notebook_{frw}_{month}{Day}{Year}.ipynb
-    |DescriptionOfPython.py
-    +C2
-    |+final
+    +cohort1
+    ||final
     ||ml
     ||databricks
     ||traffic
-    +Vis
-    +ML
-    +Documents
-    +External
-    +Data
-    Notebooks
+    +cohort2
+    ||Exploration
+    |||description_of_notebook_{frw}_{month}{Day}{Year}.ipynb
+    |||DescriptionOfPython.py
+    ||documents
+    ||external
+    ||data
+    ||config
     README.md
-
 
 
 
