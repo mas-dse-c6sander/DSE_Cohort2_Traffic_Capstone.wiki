@@ -1,6 +1,6 @@
     +Exploration
     |description_of_notebook_{frw}_{month}{Day}{Year}.ipynb
-    |description_of_python.py
+    |DescriptionOfPython.py
     +C2
     |+final
     ||ml
