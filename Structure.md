@@ -1,4 +1,5 @@
-    Exploratory
+    +Exploration: 
+    |description_of_notebook_{frw}_{month}{Day}{Year}.ipynb
     +C2
     |+final
     ||ml
@@ -11,5 +12,7 @@
     +Data
     Notebooks
     README.md
+
+
 
 
