@@ -1,6 +1,5 @@
 Welcome to the DSE_Cohort2_Traffic_Capstone wiki!
 
-### [Directory Structure](Structure)
 
 # Project Organization
 
@@ -22,6 +21,7 @@ https://kanbanflow.com/board/39b5b82d84b139d7bef8e203f9b72794
 (https://docs.google.com/document/d/1_lPC3fesHYGx80TrlvYWXgHQmb4oFvS52yigUIWc4Sc/edit)
 
 ## Sections
+### [Directory Structure](Structure)
 ### [Environment Setup](Environment)
 * [Git Tips](git-tips)
 
