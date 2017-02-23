@@ -1,6 +1,6 @@
 Welcome to the DSE_Cohort2_Traffic_Capstone wiki!
 
-### [Structure](Structure)
+### [Directory Structure](Structure)
 
 # Project Organization
 
