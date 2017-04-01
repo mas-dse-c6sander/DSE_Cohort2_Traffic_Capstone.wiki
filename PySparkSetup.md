@@ -24,4 +24,6 @@ Paste below into document:
     $SPARK_PATH/bin/pyspark --master local[2]
 
 
-From terminal run: "./start_spark.bash"``
+From terminal run: "./start_spark.bash ."``
+
+Note: make sure you only run one spark notebook at a time...
