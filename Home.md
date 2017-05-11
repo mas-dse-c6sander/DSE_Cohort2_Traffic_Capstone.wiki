@@ -6,6 +6,9 @@ Welcome to the DSE_Cohort2_Traffic_Capstone wiki!
 ## Kanban Board
 https://kanbanflow.com/board/39b5b82d84b139d7bef8e203f9b72794
 
+## Visualization
+https://mas-dse-c6sander.github.io/DSE_Cohort2_Traffic_Capstone/cohort2/vis/WiggleVis/index.html
+
 ## Google Docs:
 
 [DSE260A Team 1 submission for 1 page project proposal]
