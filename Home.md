@@ -7,21 +7,26 @@ Welcome to the DSE_Cohort2_Traffic_Capstone wiki!
 https://kanbanflow.com/board/39b5b82d84b139d7bef8e203f9b72794
 
 ## Visualization
-https://mas-dse-c6sander.github.io/DSE_Cohort2_Traffic_Capstone/cohort2/vis/WiggleVis/index.html
+[WiggleVis](https://mas-dse-c6sander.github.io/DSE_Cohort2_Traffic_Capstone/cohort2/vis/WiggleVis/index.html)
+
+[HeuristicClusterHeatmap](https://public.tableau.com/profile/josh.duclos#!/vizhome/HeuristicClusterHeatmap/TimeScrub)
+
+[Wiggles_AllStations_Weekdays](https://public.tableau.com/profile/miki.hardisty#!/vizhome/Wiggles_AllStations_Weekdays/Dashboard1)
+
+[Traffic_Wiggles](https://public.tableau.com/profile/miki.hardisty#!/vizhome/traffic_wiggles/Dashboard1)
+
+[Wiggles_by_min](https://public.tableau.com/profile/cj6271#!/vizhome/wiggles_by_min/Dashboard1)
+
+[SensorHealth](https://public.tableau.com/profile/chris.sanders#!/vizhome/Station_day_analysis/Story1)
 
 ## Google Docs:
+[DSE260A Team 1 submission for 1 page project proposal](https://docs.google.com/document/d/1uneE6s9WurBlm7KbAEbyrIILXWheAwbuc7BM0M3J7K0/edit)
 
-[DSE260A Team 1 submission for 1 page project proposal]
-(https://docs.google.com/document/d/1uneE6s9WurBlm7KbAEbyrIILXWheAwbuc7BM0M3J7K0/edit)
+[Ilkay/Yoav proposal](https://docs.google.com/document/d/1MTVnfAPmpZK0k_u4nPz4ZJzD18Xs7syqpCkSht4nUgU/edit#heading=h.udnycnuqolam)
 
-[Ilkay/Yoav proposal]
-(https://docs.google.com/document/d/1MTVnfAPmpZK0k_u4nPz4ZJzD18Xs7syqpCkSht4nUgU/edit#heading=h.udnycnuqolam)
+[Project Document](https://docs.google.com/document/d/1F8Inzv1ELa6ctPOCKhs0xIyGPog_4qBHEAXMKAbIQ0g/edit)
 
-[Project Document]
-(https://docs.google.com/document/d/1F8Inzv1ELa6ctPOCKhs0xIyGPog_4qBHEAXMKAbIQ0g/edit)
-
-[Cohort 1 Question Document]
-(https://docs.google.com/document/d/1_lPC3fesHYGx80TrlvYWXgHQmb4oFvS52yigUIWc4Sc/edit)
+[Cohort 1 Question Document](https://docs.google.com/document/d/1_lPC3fesHYGx80TrlvYWXgHQmb4oFvS52yigUIWc4Sc/edit)
 
 ## Sections
 ### [Directory Structure](Structure)
@@ -34,7 +39,7 @@ https://mas-dse-c6sander.github.io/DSE_Cohort2_Traffic_Capstone/cohort2/vis/Wigg
 ### [PeMS Data Information](PeMS Data Information)
 * [2015 D11 Freeways](List-of-Freeways-in-Rank-Order-for-2015) (ranked by percent observed)
 
-### [Data exploration] (Data Exploration)
+### [Data exploration](Data Exploration)
 ### [Glossary](Glossary)
 
 ## AWS Costs
