@@ -35,10 +35,11 @@ https://kanbanflow.com/board/39b5b82d84b139d7bef8e203f9b72794
 
 ### [Visualization Tool](Visualization)
 ### [Recreation of Cohort 1 Material](Recreation)
-### [PeMS Data Information](PeMS Data Information)
-* [2015 D11 Freeways](List-of-Freeways-in-Rank-Order-for-2015) (ranked by percent observed)
 
-### [Data exploration](Data Exploration)
+### [PeMS Data Information](https://github.com/mas-dse-c6sander/DSE_Cohort2_Traffic_Capstone/wiki/PeMS-Data-Information)
+* [List of Freeways In Ranked Order](https://github.com/mas-dse-c6sander/DSE_Cohort2_Traffic_Capstone/wiki/List-of-Freeways-in-Rank-Order-for-2015) ranked by percent observed
+
+### [Data Exploration](https://github.com/mas-dse-c6sander/DSE_Cohort2_Traffic_Capstone/wiki/Data-Exploration)
 ### [Glossary](Glossary)
 
 ## AWS Costs
