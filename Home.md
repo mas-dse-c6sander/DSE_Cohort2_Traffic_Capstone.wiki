@@ -15,11 +15,22 @@
 
 [How-To Record a Google Hangouts Session](Google-Hangouts-Recording)
 
+[How-To Use Wiggle Analysis Functions](Wiggle-Analysis)
+
+[How-To Setup PySpark Locally](PySparkSetup)
+
+[How-To Present Jupyter Notebooks in Slide Form](Notebook-Presentations)
+
+[How-To Use AWS Command Line Interface](AWS-CLI)
+
 ## Additional Information
 [PeMS Data Information](https://github.com/mas-dse-c6sander/DSE_Cohort2_Traffic_Capstone/wiki/PeMS-Data-Information)
+
 
 [List of Freeways In Ranked Order](https://github.com/mas-dse-c6sander/DSE_Cohort2_Traffic_Capstone/wiki/List-of-Freeways-in-Rank-Order-for-2015)
 
 [Data Exploration](https://github.com/mas-dse-c6sander/DSE_Cohort2_Traffic_Capstone/wiki/Data-Exploration)
+
+[Sensor Health](Sensor-Health)
 
 [Glossary](Glossary)
